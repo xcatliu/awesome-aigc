@@ -64,6 +64,10 @@ AIGC，全称是 Artificial Intelligence Generated Content，是指由 AI 生成
 
 [讯飞听见](https://www.iflyrec.com/) 语音转文字
 
+### 音乐生成
+
+[Name in Tune](https://nameintune.com/) - 将名字和共同回忆制作成英文歌曲礼物，支持先编辑歌词，再生成 MP3/WAV 和私人礼物页面；完整歌曲为一次性付费套餐，9 美元起，新账号提供有限预览点数。
+
 ## 在线 AI 模型训练与试玩平台
 
 [飞桨 AI Studio](https://aistudio.baidu.com/) - 百度旗下的在线算力平台
